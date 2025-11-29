@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CardHarbor™ – Premium Digital Gift Cards</title>
+
+<!-- SEO -->
+<meta name="description" content="CardHarbor™ – Buy, browse and redeem digital gift cards instantly. Trusted by thousands. Secure delivery and fast checkout.">
+<meta name="theme-color" content="#4B6EF5">
+
+<style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif;}
+    body{background:#f9fafc;color:#1a1a1a;line-height:1.6;overflow-x:hidden;}
+
+    /* SMOOTH FADE */
+    .fade{opacity:0;transform:translateY(20px);transition:all .7s ease;}
+    .fade.visible{opacity:1;transform:translateY(0);}
+
+    /* NAVBAR */
+    nav{
+        width:100%;padding:18px 6%;display:flex;justify-content:space-between;
+        align-items:center;background:#fff;
+        box-shadow:0 2px 10px rgba(0,0,0,0.05);
+        position:sticky;top:0;z-index:100;
+    }
+    nav h1{font-size:1.6rem;font-weight:800;color:#4B6EF5;}
+    .nav-links a{
+        margin-left:25px;text-decoration:none;color:#333;font-weight:500;
+        transition:.3s;font-size:1rem;
+    }
+    .nav-links a:hover{color:#4B6EF5;}
+
+    /* HERO */
+    .hero{
+        padding:100px 6%;display:flex;flex-wrap:wrap;align-items:center;
+        justify-content:space-between;background:linear-gradient(135deg,#4B6EF5,#6F8DFF);
+        color:white;border-radius:0 0 35px 35px;
+    }
+    .hero-text{flex:1;min-width:300px;}
+    .hero-text h2{font-size:3rem;font-weight:800;margin-bottom:15px;}
+    .hero-text p{font-size:1.2rem;margin-bottom:25px;}
+    .hero button{
+        padding:15px 34px;font-size:1.1rem;background:white;color:#4B6EF5;
+        border:none;border-radius:12px;font-weight:700;cursor:pointer;
+        transition:.3s;
+    }
+    .hero button:hover{transform:scale(1.06);}
+    .hero-img img{
+        width:450px;border-radius:20px;margin-top:20px;
+        box-shadow:0 10px 30px rgba(0,0,0,0.25);
+    }
+
+    /* FEATURES */
+    .features{padding:80px 6%;text-align:center;}
+    .features h3{font-size:2.4rem;font-weight:700;margin-bottom:45px;color:#111;}
+    .feature-grid{
+        display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+        gap:28px;
+    }
+    .card{
+        background:white;padding:25px;border-radius:16px;
+        box-shadow:0 6px 25px rgba(0,0,0,0.08);transition:.3s;
+    }
+    .card:hover{transform:translateY(-6px);}
+    .card img{width:100%;border-radius:12px;margin-bottom:15px;}
+    .card h4{font-size:1.3rem;margin-bottom:8px;}
+    .card p{font-size:1rem;color:#555;}
+
+    /* PRODUCTS */
+    .products{padding:80px 6%;text-align:center;}
+    .products h3{font-size:2.3rem;font-weight:700;margin-bottom:30px;}
+    .product-grid{
+        display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+        gap:22px;
+    }
+    .product-card{
+        background:white;padding:20px;border-radius:14px;
+        box-shadow:0 4px 18px rgba(0,0,0,0.07);transition:.3s;
+    }
+    .product-card:hover{transform:translateY(-6px);}
+    .product-card img{width:100%;border-radius:10px;margin-bottom:12px;}
+    .product-card h4{margin-bottom:6px;font-size:1.15rem;}
+    .product-card button{
+        width:100%;padding:12px;border:none;border-radius:8px;
+        background:#4B6EF5;color:white;font-size:1rem;font-weight:600;
+        cursor:pointer;transition:.3s;margin-top:10px;
+    }
+    .product-card button:hover{background:#6F8DFF;}
+
+    /* TESTIMONIALS */
+    .testimonials{
+        padding:80px 6%;background:#eef1ff;text-align:center;
+    }
+    .testimonial-box{
+        max-width:850px;margin:auto;background:white;padding:35px;
+        border-radius:20px;box-shadow:0 8px 25px rgba(0,0,0,0.1);
+    }
+    .testimonial-box img{
+        width:80px;height:80px;border-radius:50%;object-fit:cover;margin-bottom:15px;
+    }
+    .testimonial-box p{font-size:1.1rem;margin-top:10px;color:#333;}
+
+    /* FOOTER */
+    footer{
+        margin-top:80px;text-align:center;padding:30px 6%;
+        background:#fff;border-top:1px solid #ddd;
+    }
+    footer a{
+        margin:0 15px;text-decoration:none;color:#444;font-weight:500;
+        font-size:1rem;
+    }
+    footer a:hover{color:#4B6EF5;}
+
+    /* MOBILE */
+    @media(max-width:700px){
+        .hero-text h2{font-size:2.2rem;}
+        .hero-img img{width:100%;}
+        nav .nav-links{display:none;}
+    }
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h1>CardHarbor™</h1>
+    <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#products">Gift Cards</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero fade">
+    <div class="hero-text">
+        <h2>Your Trusted Digital Gift Card Marketplace</h2>
+        <p>Browse premium digital gift cards instantly. Secure delivery, verified brands, and the easiest shopping experience online.</p>
+        <button onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'});">Browse Cards</button>
+    </div>
+    <div class="hero-img">
+        <img src="https://via.placeholder.com/450x350?text=Gift+Card+Showcase" alt="Gift Cards">
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features" class="features fade">
+    <h3>Why Choose CardHarbor?</h3>
+    <div class="feature-grid">
+        <div class="card">
+            <img src="https://via.placeholder.com/400x250?text=Instant+Delivery">
+            <h4>Instant Delivery</h4>
+            <p>Receive digital codes within seconds—fast and reliable every time.</p>
+        </div>
+        <div class="card">
+            <img src="https://via.placeholder.com/400x250?text=Top+Brand+Selection">
+            <h4>Top Brand Selection</h4>
+            <p>Choose from global brands across gaming, shopping, entertainment, and more.</p>
+        </div>
+        <div class="card">
+            <img src="https://via.placeholder.com/400x250?text=Secure+Checkout">
+            <h4>Secure Payments</h4>
+            <p>Protected transactions powered by top-tier encryption and safety protocols.</p>
+        </div>
+    </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" class="products fade">
+    <h3>Popular Gift Cards</h3>
+    <div class="product-grid">
+
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x200?text=Amazon+Gift+Card">
+            <h4>Amazon Gift Card</h4>
+            <p>Instant code delivery for all Amazon regions.</p>
+            <button>View Details</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x200?text=Apple+Gift+Card">
+            <h4>Apple Gift Card</h4>
+            <p>Redeem across App Store, iTunes & Apple subscriptions.</p>
+            <button>View Details</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x200?text=Google+Play+Card">
+            <h4>Google Play Card</h4>
+            <p>Use for apps, games, movies & digital items.</p>
+            <button>View Details</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x200?text=PlayStation+Store+Card">
+            <h4>PlayStation Store Card</h4>
+            <p>Top-up instantly and enjoy premium PSN content.</p>
+            <button>View Details</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="testimonials fade">
+    <h3 style="margin-bottom:20px;font-size:2.1rem;">What Our Users Say</h3>
+    <div class="testimonial-box">
+        <img src="https://via.placeholder.com/80x80?text=User">
+        <h4>Mark D.</h4>
+        <p>“Super fast delivery and very clean interface. Finally found a gift card site I trust.”</p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <a href="terms.html">Terms</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="contact.html">Contact</a>
+    <p style="margin-top:12px;color:#777;">© 2025 CardHarbor™. All Rights Reserved.</p>
+</footer>
+
+<script>
+    const faders=document.querySelectorAll('.fade');
+    function show(){
+        faders.forEach(el=>{
+            if(el.getBoundingClientRect().top < window.innerHeight - 80){
+                el.classList.add('visible');
+            }
+        });
+    }
+    window.addEventListener('scroll',show);
+    window.onload=show;
+</script>
+
+</body>
+</html>
